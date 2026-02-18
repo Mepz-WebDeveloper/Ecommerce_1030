@@ -1,0 +1,75 @@
+.mainDiv {
+  display: flex;
+  position: relative;
+  align-items: flex-start;
+  justify-content: flex-end;
+  width: 100%;
+  position: fixed;
+  z-index: 1;
+  top: 20vh;
+}
+.buttonDiv {
+  display: flex;
+  flex-direction: row;
+  writing-mode: vertical-rl;
+  width: 3em;
+  height: 300px;
+  text-align: center;
+  background-color: #535766;
+  color: #fff;
+  padding-top: 20px;
+  transition: transform 0.3s ease;
+  order: -1;
+  z-index: 10;
+}
+
+.buttonDiv.moved {
+  /* transform: translateX(-20px); */
+}
+.buttonDiv button {
+  background-color: #535766;
+  color: #fff;
+  border: none;
+  text-align: center;
+}
+.verticalParah {
+  writing-mode: vertical-rl;
+  width: 1em;
+  height: auto;
+  margin: 0;
+  text-align: center;
+  padding: 10px;
+  font-size: 24px;
+  margin-top: 20px;
+}
+.offerDiv {
+  background-image: linear-gradient(270deg, #fef9e5, #fde3f3);
+  opacity: 0;
+  transform: translateX(20px);
+  transition: all 0.3s ease;
+  order: 2;
+  flex-shrink: 0;
+  padding: 20px;
+  width: 450px;
+}
+
+.commonDiv {
+  display: flex;
+  margin-left: auto;
+  margin-right: 20px;
+}
+
+.offerDiv.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+button {
+  border: none;
+  background-color: #fff;
+  text-align: center;
+}
+
+.flexDiv {
+  display: flex;
+  gap: 1em;
+}

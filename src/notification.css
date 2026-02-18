@@ -1,0 +1,31 @@
+.chatOne {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #333;
+}
+
+.notificationChat {
+  border: 1px solid #333;
+  height: 60vh;
+  width: 25vw;
+  overflow-x: scroll;
+  border-radius: 5px;
+  border-top: 10px solid red;
+  background-color: #fff;
+}
+
+.chatAll {
+  margin-left: 20px;
+}
+
+/* Hide scrollbar for all browsers */
+.notificationChat::-webkit-scrollbar {
+  display: none;
+}
+
+.notificationChat {
+  -ms-overflow-style: none; /* IE/Edge */
+  scrollbar-width: none; /* Firefox */
+}

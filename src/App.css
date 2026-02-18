@@ -2,6 +2,19 @@
   text-align: center;
 }
 
+.notifyButton {
+  bottom: 15vh;
+  right: 8vw;
+  position: fixed;
+  z-index: 1000;
+}
+
+.offer {
+  top: 25vh;
+  right: 2vw;
+  position: fixed;
+  z-index: 1000;
+}
 .App-logo {
   height: 40vmin;
   pointer-events: none;
